@@ -1,0 +1,8 @@
+keys/
+data/
+certs/
+__pycache__/
+phishing_results.txt
+passwords.txt
+*.db
+venv/
